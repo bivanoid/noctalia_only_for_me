@@ -113,11 +113,12 @@ void ControlCenterPanel::create() {
   }
 
   auto rootLayout = ui::row({
-      .out = &m_rootLayout,
-      .align = FlexAlign::Stretch,
-      .gap = Style::panelPadding * scale,
-      .padding = 0.0F,
-  });
+        .out = &m_rootLayout,
+        .align = FlexAlign::Stretch,
+        .gap = Style::panelPadding * scale,
+        .padding = 0.0F,
+    });
+
 
   if (m_showSidebar) {
     auto sidebar = ui::column({
